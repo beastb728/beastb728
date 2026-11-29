@@ -19,24 +19,10 @@ recently: shipped EzPC at ETHGlobal Mumbai 2026
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/beastb728/cyros">cyros/</a></h4>
-      Adaptive Linux environment for handheld gaming devices, built with Buildroot. Telemetry, workload-aware tuning and predictive power management to stretch performance and battery life.
-      <br /><br />
-      <code>Linux</code> <code>Buildroot</code> <code>Shell</code>
-    </td>
-    <td width="50%" valign="top">
       <h4><a href="https://github.com/beastb728/FogLink">FogLink/</a></h4>
       Collision warnings for fog on Indian expressways. When a vehicle ahead brakes hard, drivers behind hear a spoken alert in about 300 ms. No accounts, no location history.
       <br /><br />
       <code>Kotlin</code> <code>Go</code> <code>WebSockets</code> <code>OpenStreetMap</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/beastb728/bittorrent-from-scratch">bittorrent-from-scratch/</a></h4>
-      A BitTorrent client written end to end: torrent parsing, peer discovery, handshakes, piece downloading and SHA-1 verification.
-      <br /><br />
-      <code>Python</code> <code>Networking</code> <code>Protocols</code>
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/beastb728/EzPC">EzPC/</a></h4>
@@ -45,13 +31,28 @@ recently: shipped EzPC at ETHGlobal Mumbai 2026
       <code>JavaScript</code> <code>AI agents</code> <code>Hedera</code> <code>x402</code>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/beastb728/urban-heat-intelligence-platform">urban-heat-intelligence-platform/</a></h4>
+      Finds urban heat hotspots from Landsat data, explains what drives them with SHAP, and simulates how much cooling interventions would help.
+      <br /><br />
+      <code>Python</code> <code>XGBoost</code> <code>SHAP</code> <code>Geospatial</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/beastb728/chat-wrapped">chat-wrapped/</a></h4>
+      Spotify-Wrapped-style cards and a “Who said it?” party game from your WhatsApp chat export. Runs entirely in the browser; nothing is uploaded.
+      <br /><br />
+      <code>JavaScript</code> <code>PWA</code> <code>Privacy</code> <code>Offline</code>
+    </td>
+  </tr>
 </table>
 
 **Also in the directory:**
-[urban-heat-intelligence-platform](https://github.com/beastb728/urban-heat-intelligence-platform) ·
+[tripsy](https://github.com/beastb728/tripsy) ·
+[emergent-language](https://github.com/beastb728/emergent-language) ·
+[cyros](https://github.com/beastb728/cyros) ·
 [rag-debugger](https://github.com/beastb728/rag-debugger) ·
-[rag-memory](https://github.com/beastb728/rag-memory) ·
-[emergent-language](https://github.com/beastb728/emergent-language)
+[rag-memory](https://github.com/beastb728/rag-memory)
 
 ### `$ ls -t ~/projects | head -5`
 
