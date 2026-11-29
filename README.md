@@ -14,6 +14,10 @@ habit: rebuilding things from scratch to see how they work
 recently: shipped EzPC at ETHGlobal Mumbai 2026
 ```
 
+### `$ open ~/portfolio`
+
+**[beastb-thread.vercel.app](https://beastb-thread.vercel.app)**: my portfolio as a world you fly through, one floating island per project. Short on time? [Recruiter mode](https://beastb-thread.vercel.app/#recruiter) is the plain page.
+
 ### `$ ls ~/projects`
 
 <table>
