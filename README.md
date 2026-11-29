@@ -53,6 +53,18 @@ recently: shipped EzPC at ETHGlobal Mumbai 2026
 [rag-memory](https://github.com/beastb728/rag-memory) ·
 [emergent-language](https://github.com/beastb728/emergent-language)
 
+### `$ ls -t ~/projects | head -5`
+
+<!-- RECENT:START -->
+- **[AI-Hunger-Games](https://github.com/beastb728/AI-Hunger-Games)**: Multi-agent simulation where LLM contestants form alliances, betray each other and generate emergent stories. Early prototype. <sub>`Nov 2026`</sub>
+- **[freeze](https://github.com/beastb728/freeze)**: Work in progress: turn your friends' phones into a synced camera rig and orbit the frozen moment in 3D. No GPU, no app install. <sub>`Nov 2026`</sub>
+- **[tripsy](https://github.com/beastb728/tripsy)**: Log trip payments on the spot, split them with exactly who it was for, and settle up with one-tap UPI. <sub>`Nov 2026`</sub>
+- **[CognitiveArena](https://github.com/beastb728/CognitiveArena)**: AGORA: four AI agents debate your question, critique and score each other, then merge into one answer. Next.js + Groq. <sub>`Nov 2026`</sub>
+- **[rag-debugger](https://github.com/beastb728/rag-debugger)**: Score RAG answers: retrieval relevance, coverage, faithfulness and unsupported entities or numbers. CLI and Python API. <sub>`Nov 2026`</sub>
+<!-- RECENT:END -->
+
+<sub>What I worked on most recently. Updated every day by a GitHub Action.</sub>
+
 ### `$ echo $STACK`
 
 <p>
