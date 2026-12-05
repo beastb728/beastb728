@@ -61,11 +61,11 @@ recently: shipped EzPC at ETHGlobal Mumbai 2026
 ### `$ ls -t ~/projects | head -5`
 
 <!-- RECENT:START -->
+- **[leetcode](https://github.com/beastb728/leetcode)**: My LeetCode solutions and notes, mostly C++, organised by topic <sub>`Dec 2026`</sub>
 - **[hoverpill](https://github.com/beastb728/hoverpill)**: A small floating pill for Linux (X11) with music controls, notes, copy history, a drop shelf and a blob you can throw <sub>`Dec 2026`</sub>
 - **[tripsy](https://github.com/beastb728/tripsy)**: Log trip payments on the spot, split them with exactly who it was for, and settle up with one-tap UPI. <sub>`Nov 2026`</sub>
 - **[cyros](https://github.com/beastb728/cyros)**: Small Buildroot Linux image for handheld gaming devices: telemetry daemons and a decision engine that picks a power profile. Early… <sub>`Nov 2026`</sub>
 - **[AI-Hunger-Games](https://github.com/beastb728/AI-Hunger-Games)**: Multi-agent simulation where LLM contestants form alliances, betray each other and generate emergent stories. Early prototype. <sub>`Nov 2026`</sub>
-- **[freeze](https://github.com/beastb728/freeze)**: Work in progress: turn your friends' phones into a synced camera rig and orbit the frozen moment in 3D. No GPU, no app install. <sub>`Nov 2026`</sub>
 <!-- RECENT:END -->
 
 <sub>What I worked on most recently. Updated every day by a GitHub Action.</sub>
