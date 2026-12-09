@@ -61,11 +61,11 @@ recently: shipped EzPC at ETHGlobal Mumbai 2026
 ### `$ ls -t ~/projects | head -5`
 
 <!-- RECENT:START -->
+- **[nobody-taught-it-to-walk](https://github.com/beastb728/nobody-taught-it-to-walk)**: A four-legged blob learns to walk from nothing on a laptop CPU, then limps on when you rip off a leg. MuJoCo + PPO + Three.js. <sub>`Dec 2026`</sub>
 - **[leetcode](https://github.com/beastb728/leetcode)**: My LeetCode solutions and notes, mostly C++, organised by topic <sub>`Dec 2026`</sub>
 - **[hoverpill](https://github.com/beastb728/hoverpill)**: A small floating pill for Linux (X11) with music controls, notes, copy history, a drop shelf and a blob you can throw <sub>`Dec 2026`</sub>
 - **[tripsy](https://github.com/beastb728/tripsy)**: Log trip payments on the spot, split them with exactly who it was for, and settle up with one-tap UPI. <sub>`Nov 2026`</sub>
 - **[cyros](https://github.com/beastb728/cyros)**: Small Buildroot Linux image for handheld gaming devices: telemetry daemons and a decision engine that picks a power profile. Early… <sub>`Nov 2026`</sub>
-- **[AI-Hunger-Games](https://github.com/beastb728/AI-Hunger-Games)**: Multi-agent simulation where LLM contestants form alliances, betray each other and generate emergent stories. Early prototype. <sub>`Nov 2026`</sub>
 <!-- RECENT:END -->
 
 <sub>What I worked on most recently. Updated every day by a GitHub Action.</sub>
