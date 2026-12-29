@@ -61,11 +61,11 @@ recently: shipped EzPC at ETHGlobal Mumbai 2026
 ### `$ ls -t ~/projects | head -5`
 
 <!-- RECENT:START -->
-- **[coreutils](https://github.com/beastb728/coreutils)**: Cross-platform Rust rewrite of the GNU coreutils <sub>`Dec 2026`</sub>
-- **[gsoc-org-radar](https://github.com/beastb728/gsoc-org-radar)**: Find GSoC organisations where newcomers actually get merged: merge speed, beginner issues and GSoC history for every org. <sub>`Dec 2026`</sub>
-- **[alphaprint](https://github.com/beastb728/alphaprint)**: Follows the footprints big money leaves in public data: Indian equities and crypto, point-in-time backtests <sub>`Dec 2026`</sub>
 - **[valorant-scout](https://github.com/beastb728/valorant-scout)**: VALORANT scouting tool for coaches: Operator profiler and tactical insights from pro match data (Cloud9 x JetBrains Hackathon 2026) <sub>`Dec 2026`</sub>
-- **[tox](https://github.com/beastb728/tox)**: Command line driven CI frontend and development task automation tool. <sub>`Dec 2026`</sub>
+- **[urban-heat-intelligence-platform](https://github.com/beastb728/urban-heat-intelligence-platform)**: Geospatial AI platform for urban heat hotspot detection, driver attribution, and optimization of cooling interventions using explainable… <sub>`Dec 2026`</sub>
+- **[tripsy](https://github.com/beastb728/tripsy)**: Log trip payments on the spot, split them with exactly who it was for, and settle up with one-tap UPI. <sub>`Dec 2026`</sub>
+- **[scroll-meter](https://github.com/beastb728/scroll-meter)**: Chrome extension that measures how far you scroll and turns it into funny real-world comparisons <sub>`Dec 2026`</sub>
+- **[rag-memory](https://github.com/beastb728/rag-memory)**: Search and ask questions about the files on your computer, fully offline. Watches folders and re-indexes; ChromaDB + Ollama. <sub>`Dec 2026`</sub>
 <!-- RECENT:END -->
 
 <sub>What I worked on most recently. Updated every day by a GitHub Action.</sub>
