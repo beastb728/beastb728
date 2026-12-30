@@ -6,7 +6,7 @@
 <!-- Typing line -->
 <p align="center">
   <a href="https://beastb-thread.vercel.app">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=7AA2F7&center=true&vCenter=true&width=620&lines=Engineering+student+in+Jaipur+%C2%B7+from+New+Delhi;Systems+%C2%B7+Applied+AI+%C2%B7+Embedded+hardware;Shipped+EzPC+at+ETHGlobal+Mumbai+2026;Currently+rebuilding+something+from+scratch..." alt="Engineering student in Jaipur, from New Delhi. Systems, applied AI and embedded hardware." />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=7AA2F7&center=true&vCenter=true&width=620&lines=Engineering+student+in+Jaipur+%C2%B7+from+New+Delhi;AI+agents+%C2%B7+Machine+learning+%C2%B7+Deep+learning;Shipped+EzPC+at+ETHGlobal+Mumbai+2026;Currently+rebuilding+something+from+scratch..." alt="Engineering student in Jaipur, from New Delhi. AI agents, machine learning and deep learning." />
   </a>
 </p>
 
@@ -27,7 +27,7 @@ class Ishaan:
     college    = "Jaipur, India"
     home       = "New Delhi, India"
     role       = "Engineering student"
-    focus      = ["systems", "applied AI", "embedded"]
+    focus      = ["AI agents", "machine learning", "deep learning"]
     habit      = "rebuilding things from scratch"
     hackathons = {
         "ETHGlobal Mumbai 2026": "EzPC",
@@ -45,14 +45,14 @@ class Ishaan:
   <a href="https://github.com/beastb728/EzPC"><img src="./assets/cards/EzPC.svg" width="49%" alt="EzPC" /></a>
   <a href="https://github.com/beastb728/urban-heat-intelligence-platform"><img src="./assets/cards/urban-heat-intelligence-platform.svg" width="49%" alt="urban-heat-intelligence-platform" /></a>
   <a href="https://github.com/beastb728/emergent-language"><img src="./assets/cards/emergent-language.svg" width="49%" alt="emergent-language" /></a>
-  <a href="https://github.com/beastb728/bittorrent-from-scratch"><img src="./assets/cards/bittorrent-from-scratch.svg" width="49%" alt="bittorrent-from-scratch" /></a>
+  <a href="https://github.com/beastb728/rag-memory"><img src="./assets/cards/rag-memory.svg" width="49%" alt="rag-memory" /></a>
   <a href="https://github.com/beastb728/chat-wrapped"><img src="./assets/cards/chat-wrapped.svg" width="49%" alt="chat-wrapped" /></a>
 </p>
 
 ## 🛠️ Tech I build with
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,go,kotlin,ts,js,pytorch,react,nodejs,linux,bash,docker,raspberrypi,arduino,git&perline=8&theme=dark" alt="Python, C++, Go, Kotlin, TypeScript, JavaScript, PyTorch, React, Node.js, Linux, Bash, Docker, Raspberry Pi, Arduino, Git" />
+  <img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,cpp,go,kotlin,ts,js,react,nodejs,linux,docker,git&perline=7&theme=dark" alt="Python, PyTorch, scikit-learn, C++, Go, Kotlin, TypeScript, JavaScript, React, Node.js, Linux, Docker, Git" />
 </p>
 
 ## 📊 GitHub in numbers

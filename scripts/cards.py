@@ -15,7 +15,7 @@ REPOS = [
     "EzPC",
     "urban-heat-intelligence-platform",
     "emergent-language",
-    "bittorrent-from-scratch",
+    "rag-memory",
     "chat-wrapped",
 ]
 OUT = "assets/cards"
