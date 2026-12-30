@@ -6,7 +6,7 @@
 <!-- Typing line -->
 <p align="center">
   <a href="https://beastb-thread.vercel.app">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=7AA2F7&center=true&vCenter=true&width=620&lines=Engineering+student+%40+New+Delhi;Systems+%C2%B7+Applied+AI+%C2%B7+Embedded+hardware;Shipped+EzPC+at+ETHGlobal+Mumbai+2026;Currently+rebuilding+something+from+scratch..." alt="Engineering student in New Delhi. Systems, applied AI and embedded hardware." />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=7AA2F7&center=true&vCenter=true&width=620&lines=Engineering+student+in+Jaipur+%C2%B7+from+New+Delhi;Systems+%C2%B7+Applied+AI+%C2%B7+Embedded+hardware;Shipped+EzPC+at+ETHGlobal+Mumbai+2026;Currently+rebuilding+something+from+scratch..." alt="Engineering student in Jaipur, from New Delhi. Systems, applied AI and embedded hardware." />
   </a>
 </p>
 
@@ -24,7 +24,8 @@
 
 ```python
 class Ishaan:
-    location   = "New Delhi, India"
+    college    = "Jaipur, India"
+    home       = "New Delhi, India"
     role       = "Engineering student"
     focus      = ["systems", "applied AI", "embedded"]
     habit      = "rebuilding things from scratch"
