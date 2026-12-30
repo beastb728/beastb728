@@ -1,0 +1,50 @@
+name: Refresh profile graphics
+
+# Draws everything the README shows from your own repo, so nothing depends on
+# a public card server that can go down. Uses only the built-in token.
+on:
+  schedule:
+    - cron: "0 18 * * *" # daily, 23:30 IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Project cards
+        run: python3 scripts/cards.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Stats cards
+        uses: vn7n24fzkq/github-profile-summary-cards@v0.14.0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          TIME_ZONE: Asia/Kolkata
+          EXCLUDE: Jupyter Notebook,HTML,CSS
+          THEME: tokyonight
+          ANIMATION: rise
+          AUTO_PUSH: false
+
+      - name: 3D contribution city
+        uses: yoshi389111/github-profile-3d-contrib@v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      - name: Commit
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add -A assets profile-3d-contrib profile-summary-card-output
+          git diff --cached --quiet && exit 0
+          git commit -m "Refresh profile graphics"
+          git push
